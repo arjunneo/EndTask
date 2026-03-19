@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x64</Platform>
+    <ProductVersion>10.0.17763</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B2C3D4E5-F6A7-8901-BCDE-F12345678901}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.19041.0</WindowsTargetPlatformVersion>
+    <WindowsTargetPlatformMinVersion>10.0.17763.0</WindowsTargetPlatformMinVersion>
+    <AppxPackage>true</AppxPackage>
+    <AppxBundle>Always</AppxBundle>
+    <AppxBundlePlatforms Condition=" '$(Platform)' == 'x64' ">x64</AppxBundlePlatforms>
+    <AppxBundlePlatforms Condition=" '$(Platform)' == 'x86' ">x86</AppxBundlePlatforms>
+    <EntryPointProjectUniqueName>..\EndTask\EndTask.csproj</EntryPointProjectUniqueName>
+    <PackageCertificateThumbprint></PackageCertificateThumbprint>
+    <GenerateAppInstallerFile>False</GenerateAppInstallerFile>
+    <AppInstallerUpdateFrequency>1</AppInstallerUpdateFrequency>
+    <AppInstallerCheckForUpdateFrequency>OnApplicationRun</AppInstallerCheckForUpdateFrequency>
+    <GenerateTestArtifacts>True</GenerateTestArtifacts>
+    <HoursBetweenUpdateChecks>0</HoursBetweenUpdateChecks>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppxManifest Include="Package.appxmanifest">
+      <SubType>Designer</SubType>
+    </AppxManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Images\Square150x150Logo.png" />
+    <None Include="Images\Square44x44Logo.png" />
+    <None Include="Images\Wide310x150Logo.png" />
+    <None Include="Images\StoreLogo.png" />
+    <None Include="Images\SplashScreen.png" />
+    <None Include="Images\LockScreenLogo.png" />
+    <None Include="Images\Square310x310Logo.png" />
+    <None Include="Images\SmallTile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\EndTask\EndTask.csproj">
+      <SkipGetTargetFrameworkProperties>True</SkipGetTargetFrameworkProperties>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(WapProjPath)\Microsoft.DesktopBridge.props" />
+  <Import Project="$(WapProjPath)\Microsoft.DesktopBridge.targets" />
+</Project>

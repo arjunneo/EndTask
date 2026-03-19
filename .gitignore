@@ -1,0 +1,33 @@
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+.vs/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Packaging
+AppPackages/
+BundleArtifacts/
+*.msix
+*.msixbundle
+*.appx
+*.appxbundle
+
+# Test results
+TestResults/
+
+# Rider / VS Code
+.idea/
+.vscode/
+*.DotSettings
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
